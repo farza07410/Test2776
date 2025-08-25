@@ -1,0 +1,15 @@
+table{
+    width: 700px;
+
+    text-align: center;
+    border-collapse: collapse;
+
+}
+
+    tr{
+    height: 30px;
+}
+
+table {
+    margin: auto;
+}
